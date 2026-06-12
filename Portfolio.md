@@ -1,1 +1,2 @@
 KAREN ORTELLADO
+## Habilidades Técnicas 
